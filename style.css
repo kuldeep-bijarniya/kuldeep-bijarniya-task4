@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.box{
+    height: 400px;
+    width: 600px;
+    margin-top: 10vh;
+    margin-left: 25vw;
+}
+img{
+    height: 320px;
+    width: 600px;
+    display: block;
+}
+button{
+    margin-top: -5px;
+    height: 80px;
+    width: 600px;
+    background: linear-gradient(90deg,gold,green);
+    color: white;
+    font-size: 1.5rem;
+}
